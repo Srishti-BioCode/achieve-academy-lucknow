@@ -1,0 +1,6 @@
+{
+  "name": "Achieve Academy",
+  "description": "Small-batch coaching institute for Classes 6–12 (CBSE/ICSE) and JEE/NEET Foundation in Gomti Nagar, Lucknow. View courses, fees, batch timings, results, and book a free demo class directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
